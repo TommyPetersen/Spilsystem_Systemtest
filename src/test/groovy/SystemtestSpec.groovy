@@ -3,7 +3,7 @@ import org.springframework.web.client.RestClient
 import spock.lang.Specification
 import groovy.json.JsonSlurper
 
-class ProeveSpec extends Specification {
+class SystemtestSpec extends Specification {
     def "spilsystem"() {
         given:
             RestClient restClient = RestClient.create()
